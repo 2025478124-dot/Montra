@@ -120,35 +120,35 @@ The following screenshots demonstrate the main interfaces of MONTRA.
 
 ### 6.1 Home Screen
 
-<!-- Insert Home Screen screenshot here -->
+![MONTRA Home Screen](screenshots/home.png)
 
 ### 6.2 Wallet and Budget
 
-<!-- Insert Wallet and Budget screenshot here -->
+![Wallet and Budget](screenshots/wallet_budget.png)
 
 ### 6.3 Transaction History
 
-<!-- Insert Transaction History screenshot here -->
+![Transaction History](screenshots/transaction_history.png)
 
 ### 6.4 Transaction Details
 
-<!-- Insert Transaction Details screenshot here -->
+![Transaction Details](screenshots/transaction_details.png)
 
 ### 6.5 Personal Savings Vault
 
-<!-- Insert Personal Savings Vault screenshot here -->
+![Personal Savings Vault](screenshots/personal_vault.png)
 
 ### 6.6 Shared Savings Vault
 
-<!-- Insert Shared Savings Vault screenshot here -->
+![Shared Savings Vault](screenshots/shared_vault.png)
 
 ### 6.7 Profile and About
 
-<!-- Insert Profile and About screenshot here -->
+![Profile and About](screenshots/profile_about.png)
 
 ### 6.8 Launcher Icon
 
-<!-- Insert MONTRA Launcher Icon here -->
+![MONTRA Launcher Icon](screenshots/launcher_icon.png)
 
 ## ⚙️ 7. System Logic and Processing Rules
 
