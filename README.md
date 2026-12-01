@@ -64,43 +64,51 @@ MONTRA is designed for:
 ## ✨ 5. Key Features
 
 ### 5.1 Wallet Management
+
 - View current wallet balance.
 - Deposit money into the wallet.
 - Withdraw money from the wallet.
 
 ### 5.2 Transaction Management
+
 - View transaction history.
 - View detailed transaction information.
 - Share transaction receipts.
 
 ### 5.3 Budget Management
+
 - Set monthly budgets.
 - Monitor monthly spending.
 - Track remaining budgets.
 - Receive budget alerts.
 
 ### 5.4 Expense Tracking
+
 - Record daily expenses.
 - Categorize expenses.
 - Monitor spending activities.
 
 ### 5.5 Personal Savings Vault
+
 - Create personal savings goals.
 - Set target savings amounts.
 - Track savings progress.
 - Contribute money towards savings goals.
 
 ### 5.6 Shared Savings Vault
+
 - Create shared savings goals with another person.
 - Set shared savings targets.
 - Track individual contributions.
 - Monitor overall savings progress.
 
 ### 5.7 Rewards System
+
 - Earn reward points by achieving savings goals.
 - View rewards and points information.
 
 ### 5.8 User Profile
+
 - View and manage profile information.
 - Access security information.
 - Manage notification preferences.
@@ -111,25 +119,36 @@ MONTRA is designed for:
 The following screenshots demonstrate the main interfaces of MONTRA.
 
 ### 6.1 Home Screen
-![MONTRA Home Screen](Home%20Screen.png)
+
+<!-- Insert Home Screen screenshot here -->
 
 ### 6.2 Wallet and Budget
-![MONTRA Wallet and Budget](Wallet%20%26%20Budget.png)
+
+<!-- Insert Wallet and Budget screenshot here -->
 
 ### 6.3 Transaction History
-![MONTRA Transaction History](Transaction%20History.png)
+
+<!-- Insert Transaction History screenshot here -->
 
 ### 6.4 Transaction Details
-![MONTRA Transaction Details](Transaction%20Details.png)
+
+<!-- Insert Transaction Details screenshot here -->
 
 ### 6.5 Personal Savings Vault
-![MONTRA Personal Savings Vault](Personal%20Savings%20Vault.png)
+
+<!-- Insert Personal Savings Vault screenshot here -->
 
 ### 6.6 Shared Savings Vault
-![MONTRA Shared Savings Vault](Shared%20Savings%20Vault.png)
+
+<!-- Insert Shared Savings Vault screenshot here -->
 
 ### 6.7 Profile and About
-![MONTRA Profile](Profile.png)
+
+<!-- Insert Profile and About screenshot here -->
+
+### 6.8 Launcher Icon
+
+<!-- Insert MONTRA Launcher Icon here -->
 
 ## ⚙️ 7. System Logic and Processing Rules
 
@@ -138,13 +157,30 @@ MONTRA processes financial activities using the following rules:
 | Function | Processing Logic |
 |---|---|
 | Deposit | Adds the entered amount to the wallet balance. |
-| Withdrawal | Deducts the entered amount from the wallet balance if sufficient funds are available. |
+| Withdrawal | Deducts the amount from the wallet balance if sufficient funds are available. |
 | Expense | Deducts the expense amount from the wallet balance and records its category. |
 | Budget | Calculates the remaining budget by subtracting monthly expenses from the budget limit. |
 | Personal Savings | Adds contributions to the selected personal savings goal. |
 | Shared Savings | Updates the shared savings total and records contributions. |
 | Transaction History | Stores and displays transaction records with relevant details. |
 | Rewards | Updates reward points when the applicable savings goal is achieved. |
+
+### 7.1 Financial Processing Rules and Edge Cases
+
+MONTRA applies validation and processing rules to ensure that financial activities are calculated accurately.
+
+The following rules are applied:
+
+1. **Wallet Balance:** The wallet balance is updated whenever a deposit, withdrawal or expense transaction is performed.
+2. **Deposit:** Only positive amounts are accepted and added to the current wallet balance.
+3. **Withdrawal:** The withdrawal amount must not exceed the available wallet balance.
+4. **Expense:** Expenses are deducted from the wallet balance and recorded under the selected category.
+5. **Monthly Budget:** The remaining budget is calculated by subtracting the total recorded expenses for the current month from the monthly budget limit.
+6. **Personal Savings:** Contributions increase the selected savings goal progress and cannot exceed the remaining target.
+7. **Shared Savings:** Each contribution is recorded and reflected in the shared savings progress and individual contribution records.
+8. **Rewards:** Reward points are updated when the applicable savings achievement conditions are met.
+
+These processing rules help maintain consistent financial records and prevent invalid financial operations.
 
 ### Expected Outputs
 
@@ -179,11 +215,11 @@ The application uses validation checks and user feedback to handle invalid input
 
 Examples include:
 
-- Empty amount: requests the user to enter an amount.
-- Invalid or non-positive amount: rejects the input.
-- Insufficient wallet balance: prevents an unsupported withdrawal or expense.
-- Empty savings goal name: requests a valid name.
-- Contribution exceeding the remaining target: prevents an excessive contribution.
+- Empty amount: Requests the user to enter an amount.
+- Invalid or non-positive amount: Rejects the input.
+- Insufficient wallet balance: Prevents an unsupported withdrawal or expense.
+- Empty savings goal name: Requests a valid name.
+- Contribution exceeding the remaining target: Prevents an excessive contribution.
 
 ## 📱 9. Mobile Features and Application Structure
 
@@ -215,6 +251,7 @@ MONTRA uses a consistent visual identity to provide a clear and organized financ
 - Main visual identity: Dark navy and green.
 - Interface style: Simple, modern and organized.
 - Layout hierarchy: Important financial information is presented clearly.
+- Launcher icon: Custom MONTRA icon featuring an emerald-green "M" and money-inspired visual elements.
 
 ### Usability Considerations
 
@@ -222,12 +259,11 @@ MONTRA uses a consistent visual identity to provide a clear and organized financ
 - Readable text and organized layouts.
 - Consistent visual elements across application screens.
 - Input validation feedback to help users correct mistakes.
-
-Screen-size compatibility and accessibility should be verified through testing on different Android screen sizes.
+- Responsive and usable layouts tested on different Android screen sizes, including Phone and Tablet.
 
 ## 🧪 11. Testing Summary
 
-The application was tested using eight test cases to verify its main functions, input validation and expected outputs.
+The application was tested using eight test cases to verify its main functions, input validation and expected outputs. Interface compatibility was also checked using Phone and Tablet emulator configurations.
 
 ### Testing Results
 
@@ -245,6 +281,15 @@ The application was tested using eight test cases to verify its main functions, 
 **Final Testing Result: 8/8 Test Cases Passed (100%).**
 
 All eight test cases were successfully completed. The results demonstrate that the main application functions performed as expected during testing.
+
+### Screen-Size Compatibility Testing
+
+MONTRA's interface was tested using two Android emulator screen configurations:
+
+- Phone
+- Tablet
+
+The application screens and navigation were checked to ensure the main interface and features remained accessible and usable across both configurations.
 
 ## 🛠️ 12. Technologies Used
 
@@ -296,6 +341,7 @@ The MONTRA About Screen provides basic application information, including:
 - Main application features.
 - Application version: 1.0.
 - Application category: Finance.
+- GitHub repository link.
 
 ## ⚙️ 15. Getting Started
 
@@ -332,13 +378,9 @@ git clone https://github.com/2025478124-dot/Montra.git
 Although MONTRA provides several personal finance and savings management features, the current version has some limitations:
 
 1. **Local Data Storage** — Application data is stored locally using SharedPreferences. Data is not synchronized through cloud storage.
-
 2. **No Real Banking Integration** — MONTRA does not connect to actual bank accounts or process real financial transactions.
-
 3. **No Online Account Synchronization** — Users cannot access synchronized financial data across multiple devices.
-
 4. **Shared Savings Simulation** — Shared savings contributions are demonstrated within the application and do not involve actual money transfers between users.
-
 5. **Limited Financial Reports** — The current version focuses on basic wallet, expense, budget and savings tracking rather than advanced financial analytics.
 
 These limitations may be addressed in future versions to improve the application's functionality and user experience.
