@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1424"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/vaultsBackButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="#55D6A0"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Vaults"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your savings, your future."
+            android:textColor="#B0BEC5"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Personal Vault -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#17263A"
+            android:padding="20dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔐  PERSONAL VAULT"
+                android:textColor="#55D6A0"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/personalVaultName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="My Savings Goal"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp" />
+
+            <TextView
+                android:id="@+id/personalVaultAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RM 0.00"
+                android:textColor="#55D6A0"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp" />
+
+            <ProgressBar
+                android:id="@+id/personalVaultProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="10dp"
+                android:progress="0"
+                android:max="100"
+                android:progressTint="#55D6A0"
+                android:progressBackgroundTint="#405064"
+                android:layout_marginTop="16dp" />
+
+            <Button
+                android:id="@+id/personalVaultButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Open Personal Vault"
+                android:textColor="#0B1424"
+                android:backgroundTint="#55D6A0"
+                android:layout_marginTop="18dp" />
+
+        </LinearLayout>
+
+        <!-- Shared Vault -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#17263A"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👥  SHARED VAULT"
+                android:textColor="#55D6A0"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/sharedVaultName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Our Shared Savings"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp" />
+
+            <TextView
+                android:id="@+id/sharedVaultAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RM 0.00"
+                android:textColor="#55D6A0"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp" />
+
+            <ProgressBar
+                android:id="@+id/sharedVaultProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="10dp"
+                android:progress="0"
+                android:max="100"
+                android:progressTint="#55D6A0"
+                android:progressBackgroundTint="#405064"
+                android:layout_marginTop="16dp" />
+
+            <Button
+                android:id="@+id/sharedVaultButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Open Shared Vault"
+                android:textColor="#0B1424"
+                android:backgroundTint="#55D6A0"
+                android:layout_marginTop="18dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

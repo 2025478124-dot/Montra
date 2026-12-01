@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1424"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/addSavingsBackButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="#55D6A0"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Savings"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Every little step brings you closer."
+            android:textColor="#B0BEC5"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#17263A"
+            android:padding="22dp"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PERSONAL VAULT"
+                android:textColor="#55D6A0"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/addSavingsVaultName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="My Savings Goal"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/addSavingsCurrentAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RM 0.00 saved"
+                android:textColor="#55D6A0"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wallet Balance"
+            android:textColor="#B0BEC5"
+            android:textSize="14sp"
+            android:layout_marginTop="28dp" />
+
+        <TextView
+            android:id="@+id/addSavingsWalletBalance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RM 0.00"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Amount to Save (RM)"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:layout_marginTop="30dp" />
+
+        <EditText
+            android:id="@+id/addSavingsAmountInput"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Enter amount"
+            android:inputType="numberDecimal"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#B0BEC5"
+            android:backgroundTint="#55D6A0"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/addSavingsConfirmButton"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Confirm Savings"
+            android:textColor="#0B1424"
+            android:textStyle="bold"
+            android:backgroundTint="#55D6A0"
+            android:layout_marginTop="32dp" />
+
+    </LinearLayout>
+</ScrollView>

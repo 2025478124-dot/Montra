@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1424"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/depositBackButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="‹  Back"
+            android:textColor="#55D6A0"
+            android:textSize="18sp"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Money"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="35dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Top up your MONTRA wallet"
+            android:textColor="#AAB7C5"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="#17263A"
+            android:layout_marginTop="35dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Current Wallet Balance"
+                android:textColor="#AAB7C5"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/depositBalancePreview"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RM 0.00"
+                android:textColor="#55D6A0"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter Amount"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="35dp" />
+
+        <EditText
+            android:id="@+id/depositAmountInput"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="RM 0.00"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8190A3"
+            android:textSize="22sp"
+            android:inputType="numberDecimal"
+            android:padding="16dp"
+            android:backgroundTint="#55D6A0"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your money, your goals."
+            android:textColor="#8190A3"
+            android:textSize="12sp"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/depositConfirmButton"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Confirm Deposit"
+            android:textColor="#0B1424"
+            android:textStyle="bold"
+            android:backgroundTint="#55D6A0"
+            android:layout_marginTop="35dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1424"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/profileBackButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="#55D6A0"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manage your account and preferences."
+            android:textColor="#B0BEC5"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp" />
+
+        <!-- Profile Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#17263A"
+            android:padding="24dp"
+            android:layout_marginTop="28dp">
+
+            <TextView
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:gravity="center"
+                android:text="👤"
+                android:textSize="42sp"
+                android:background="#263D50" />
+
+            <TextView
+                android:id="@+id/profileUserName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MONTRA USER"
+                android:textColor="#FFFFFF"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="14dp" />
+
+            <TextView
+                android:id="@+id/profileUserEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="user@montra.com"
+                android:textColor="#B0BEC5"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MONTRA MEMBER"
+                android:textColor="#55D6A0"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp" />
+
+        </LinearLayout>
+
+        <!-- Account Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ACCOUNT"
+            android:textColor="#55D6A0"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#17263A"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:id="@+id/profilePersonalInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👤    Personal Information     ›"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:padding="20dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#34465C" />
+
+            <TextView
+                android:id="@+id/profileSecurity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔒    Security                       ›"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:padding="20dp" />
+
+        </LinearLayout>
+
+        <!-- Preferences Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PREFERENCES"
+            android:textColor="#55D6A0"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#17263A"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:id="@+id/profileNotifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔔    Notifications                 ›"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:padding="20dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#34465C" />
+
+            <TextView
+                android:id="@+id/profileAbout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ℹ️    About MONTRA              ›"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:padding="20dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/profileLogoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Log Out"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#A83F4B"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>
