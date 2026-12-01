@@ -15,406 +15,420 @@
 | Class | CS2703B2 |
 | Course | ICT602 – Mobile Technology and Development |
 | Assignment | Individual Assignment |
-| Application Name | MONTRA |
-| Application Theme | Personal Finance and Savings Management |
+| Theme | Finance and Commerce |
 
 ---
 
-## 📌 1. Project Overview
+# 1. Project Overview
 
-MONTRA is a personal finance and savings management Android application developed to help users manage their daily finances, monitor expenses, organize budgets, and achieve their savings goals.
+MONTRA is a personal finance and savings management Android application developed to help users manage their daily finances, monitor expenses, control monthly budgets, and achieve savings goals.
 
-The application provides an integrated platform where users can manage their wallet, track financial transactions, create personal savings goals, and collaborate with others through a shared savings vault.
+The application provides a centralised platform for managing wallet transactions, tracking spending activities, and maintaining personal and shared savings.
 
-MONTRA aims to encourage better financial habits through a simple, organized, and user-friendly mobile application.
+MONTRA aims to encourage responsible financial habits through a simple, organised, and user-friendly mobile interface.
 
-## ❗ 2. Problem Statement
+## 1.1 Problem Statement
 
-Managing personal finances can be challenging, especially for individuals who do not have a proper system to monitor their income, expenses, and savings.
+Managing personal finances can be challenging, especially for students and individuals who need to control their daily spending.
 
-Some common problems include:
+Common problems include:
 
-- Difficulty tracking daily spending and financial transactions.
-- Lack of awareness of monthly spending limits.
-- Difficulty maintaining consistent savings habits.
-- Limited organization when managing personal savings goals.
-- Difficulty monitoring contributions when saving money with another person.
+- Difficulty tracking daily expenses.
+- Lack of awareness of remaining monthly budgets.
+- Difficulty monitoring savings progress.
+- Difficulty managing shared savings goals.
+- Lack of a convenient platform to review financial transactions.
 
-MONTRA was developed to address these challenges by providing financial management and savings features in one application.
+MONTRA addresses these problems by providing financial management and savings features in one Android application.
 
-## 👥 3. Target Users
+## 1.2 Target Users
 
-MONTRA is designed for:
+- University and college students.
+- Individuals managing personal finances.
+- Users who want to monitor monthly expenses.
+- Individuals or groups saving towards shared financial goals.
 
-1. **Students** — To manage limited allowances, track daily expenses, and save money.
-2. **Young Adults** — To develop better financial management habits.
-3. **Working Individuals** — To monitor monthly budgets and personal savings.
-4. **Couples and Friends** — To manage shared savings goals and monitor contributions together.
-5. **Individuals Who Want to Save Money** — To organize personal savings targets and track progress.
+## 1.3 Project Objectives
 
-## 🎯 4. Project Objectives
+1. To develop an Android application for personal finance management.
+2. To provide wallet deposit and withdrawal functionality.
+3. To allow users to monitor monthly budgets and expenses.
+4. To provide personal and shared savings features.
+5. To maintain transaction records for financial monitoring.
+6. To encourage consistent and responsible saving habits.
 
-- To provide an easy-to-use personal finance management platform.
-- To help users monitor their wallet balance and transactions.
-- To encourage responsible spending through budget management.
-- To help users set and achieve personal savings goals.
-- To support collaborative savings through a shared savings vault.
-- To motivate users through a rewards and points system.
+---
 
-## ✨ 5. Key Features
+# 2. System Features and Processing Logic
 
-### 5.1 Wallet Management
+## 2.1 Wallet Management
 
-- View current wallet balance.
-- Deposit money into the wallet.
-- Withdraw money from the wallet.
+Users can:
+- Deposit money into their wallet.
+- Withdraw money from their wallet.
+- View their current wallet balance.
 
-### 5.2 Transaction Management
+**Processing rules:**
+- A valid deposit increases the wallet balance.
+- A valid withdrawal decreases the wallet balance.
+- A withdrawal must not exceed the available wallet balance.
+- The wallet balance is updated after a successful transaction.
 
+<!-- Upload: screenshots/Deposit Output.png -->
+![Deposit Processing](screenshots/Deposit%20Output.png)
+
+<!-- Upload: screenshots/Withdrawal Output.png -->
+![Withdrawal Processing](screenshots/Withdrawal%20Output.png)
+
+## 2.2 Transaction Management
+
+Users can:
 - View transaction history.
-- View detailed transaction information.
-- Share transaction receipts.
+- View individual transaction details.
+- Review previous financial activities.
+- Share transaction receipts through Android sharing functionality.
 
-### 5.3 Budget Management
+Each recorded transaction contains relevant information such as transaction type, amount, date, and transaction details.
 
-- Set monthly budgets.
-- Monitor monthly spending.
-- Track remaining budgets.
-- Receive budget alerts.
-
-### 5.4 Expense Tracking
-
-- Record daily expenses.
-- Categorize expenses.
-- Monitor spending activities.
-
-### 5.5 Personal Savings Vault
-
-- Create personal savings goals.
-- Set target savings amounts.
-- Track savings progress.
-- Contribute money towards savings goals.
-
-### 5.6 Shared Savings Vault
-
-- Create shared savings goals with another person.
-- Set shared savings targets.
-- Track individual contributions.
-- Monitor overall savings progress.
-
-### 5.7 Rewards System
-
-- Earn reward points by achieving savings goals.
-- View rewards and points information.
-
-### 5.8 User Profile
-
-- View and manage profile information.
-- Access security information.
-- Manage notification preferences.
-- View application information.
-
-## 📸 6. Application Screenshots
-
-The following screenshots demonstrate the main interfaces of MONTRA.
-
-### 6.1 Home Screen
-
-![MONTRA Home Screen](screenshots/Home%20Screen.png)
-
-### 6.2 Wallet and Budget
-
-![Wallet and Budget](screenshots/Wallet%20&%20Budget.png)
-
-### 6.3 Transaction History
-
+<!-- Upload: screenshots/Transaction History.png -->
 ![Transaction History](screenshots/Transaction%20History.png)
 
-### 6.4 Transaction Details
-
+<!-- Upload: screenshots/Transaction Details.png -->
 ![Transaction Details](screenshots/Transaction%20Details.png)
 
-### 6.5 Personal Savings Vault
+## 2.3 Monthly Budget Management
 
+Users can:
+- Set a monthly budget.
+- Monitor total spending.
+- View their remaining budget.
+
+**Processing rule:**
+
+Remaining Budget = Monthly Budget − Recorded Expenses
+
+The remaining budget is updated when expenses are recorded.
+
+<!-- Upload: screenshots/Wallet & Budget.png -->
+![Monthly Budget](screenshots/Wallet%20%26%20Budget.png)
+
+## 2.4 Expense Tracking
+
+Users can:
+- Record expenses.
+- Select expense categories.
+- Monitor their spending activities.
+
+Recorded expenses are used to monitor monthly spending and budget usage.
+
+<!-- Upload: screenshots/Expense Output.png -->
+![Expense Processing](screenshots/Expense%20Output.png)
+
+## 2.5 Personal Savings Vault
+
+Users can:
+- Create personal savings goals.
+- Set a savings target.
+- Contribute money towards their target.
+- Monitor their savings progress.
+
+The savings progress is updated when a contribution is successfully recorded.
+
+<!-- Upload: screenshots/Personal Savings Vault.png -->
 ![Personal Savings Vault](screenshots/Personal%20Savings%20Vault.png)
 
-### 6.6 Shared Savings Vault
+## 2.6 Shared Savings Vault
 
+Users can:
+- Access a shared savings vault.
+- Set a shared savings target.
+- Record contributions.
+- Monitor shared savings progress.
+
+This feature is designed for users who want to save together towards a common goal.
+
+<!-- Upload: screenshots/Shared Savings Vault.png -->
 ![Shared Savings Vault](screenshots/Shared%20Savings%20Vault.png)
 
-### 6.7 Profile and About
+## 2.7 Rewards
 
+MONTRA includes a rewards feature designed to encourage users to achieve their savings goals and maintain consistent saving habits.
+
+## 2.8 Profile and About
+
+Users can access their profile and view information about the application and its developer.
+
+<!-- Upload: screenshots/Profile.png -->
 ![Profile and About](screenshots/Profile.png)
 
-### 6.8 Launcher Icon
+---
 
-![MONTRA Launcher Icon](screenshots/montra%20logo.png)
+# 3. Input Validation and Error Handling
 
-## ⚙️ 7. System Logic and Processing Rules
+MONTRA uses input validation to reduce incorrect financial entries and prevent invalid transactions.
 
-MONTRA processes financial activities using the following rules:
+The application accepts financial information through user input fields and provides controls for selecting or performing application actions.
 
-| Function | Processing Logic |
-|---|---|
-| Deposit | Adds the entered amount to the wallet balance. |
-| Withdrawal | Deducts the amount from the wallet balance if sufficient funds are available. |
-| Expense | Deducts the expense amount from the wallet balance and records its category. |
-| Budget | Calculates the remaining budget by subtracting monthly expenses from the budget limit. |
-| Personal Savings | Adds contributions to the selected personal savings goal. |
-| Shared Savings | Updates the shared savings total and records contributions. |
-| Transaction History | Stores and displays transaction records with relevant details. |
-| Rewards | Updates reward points when the applicable savings goal is achieved. |
+## 3.1 Input Validation Rules
 
-### 7.1 Financial Processing Rules and Edge Cases
+The application applies validation to important financial inputs, including:
 
-MONTRA applies validation and processing rules to ensure that financial activities are calculated accurately.
+1. **Deposit Amount** – The amount must be entered correctly and must be greater than zero.
+2. **Withdrawal Amount** – The amount must be valid and cannot exceed the available wallet balance.
+3. **Expense Amount** – The amount must be valid and greater than zero.
+4. **Savings Contribution** – The contribution must be valid and follow the applicable savings rules.
+5. **Monthly Budget** – The budget amount must be valid before it is saved.
 
-The following rules are applied:
+## 3.2 Error Handling
 
-1. **Wallet Balance:** The wallet balance is updated whenever a deposit, withdrawal or expense transaction is performed.
-2. **Deposit:** Only positive amounts are accepted and added to the current wallet balance.
-3. **Withdrawal:** The withdrawal amount must not exceed the available wallet balance.
-4. **Expense:** Expenses are deducted from the wallet balance and recorded under the selected category.
-5. **Monthly Budget:** The remaining budget is calculated by subtracting the total recorded expenses for the current month from the monthly budget limit.
-6. **Personal Savings:** Contributions increase the selected savings goal progress and cannot exceed the remaining target.
-7. **Shared Savings:** Each contribution is recorded and reflected in the shared savings progress and individual contribution records.
-8. **Rewards:** Reward points are updated when the applicable savings achievement conditions are met.
+The application provides validation feedback for invalid entries, such as:
 
-These processing rules help maintain consistent financial records and prevent invalid financial operations.
+- Empty input.
+- Zero or negative amounts.
+- Withdrawal exceeding available balance.
+- Invalid savings contribution.
 
-### Expected Outputs
+Validation messages guide users to correct their entries before proceeding.
 
-The application displays updated information after successful operations, including:
+## 3.3 Validation Evidence
 
-- Updated wallet balance.
-- Updated transaction history.
-- Updated monthly budget and remaining amount.
-- Updated personal savings progress.
-- Updated shared savings progress.
-- Reward points when applicable.
-- Transaction details and shareable receipts.
+<!-- Upload: screenshots/Empty Input Error.png -->
+![Empty Input Validation](screenshots/Empty%20Input%20Error.png)
 
-## 🛡️ 8. Input Validation and Error Handling
+<!-- Upload: screenshots/Invalid Amount Error.png -->
+![Invalid Amount Validation](screenshots/Invalid%20Amount%20Error.png)
 
-MONTRA includes input validation to reduce incorrect financial entries and prevent invalid operations.
+<!-- Upload: screenshots/Insufficient Balance Error.png -->
+![Insufficient Balance Validation](screenshots/Insufficient%20Balance%20Error.png)
 
-| Input | Validation Rule |
-|---|---|
-| Deposit Amount | Must be entered and greater than RM0. |
-| Withdrawal Amount | Must be greater than RM0 and cannot exceed the available wallet balance. |
-| Expense Amount | Must be greater than RM0 and cannot exceed the available wallet balance. |
-| Budget Amount | Must be a valid positive amount. |
-| Savings Goal Name | Cannot be empty. |
-| Savings Target | Must be a valid positive amount. |
-| Savings Contribution | Must be greater than RM0 and cannot exceed the applicable available amount or remaining target. |
-| Shared Vault Details | Vault name, partner name and target amount must be valid. |
+---
 
-### Error Handling
+# 4. Mobile Features and Application Structure
 
-The application uses validation checks and user feedback to handle invalid inputs and financial operations.
+MONTRA is developed as an Android mobile application with three main navigation destinations.
 
-Examples include:
+## 4.1 Main Navigation Destinations
 
-- Empty amount: Requests the user to enter an amount.
-- Invalid or non-positive amount: Rejects the input.
-- Insufficient wallet balance: Prevents an unsupported withdrawal or expense.
-- Empty savings goal name: Requests a valid name.
-- Contribution exceeding the remaining target: Prevents an excessive contribution.
+**1. Home**
+- Displays wallet information.
+- Provides access to monthly budget and expense information.
+- Shows financial summaries.
 
-## 📱 9. Mobile Features and Application Structure
+**2. Vaults**
+- Provides access to personal savings.
+- Provides access to shared savings.
+- Displays savings progress.
 
-MONTRA is developed as an Android mobile application with different functional destinations.
+**3. Profile**
+- Displays profile information.
+- Provides access to application information.
 
-### Main Application Destinations
+## 4.2 Local Data Storage and Retrieval
 
-1. **Home** — Displays wallet information, financial summaries and budget information.
-2. **Vaults** — Provides access to personal and shared savings goals.
-3. **Profile** — Provides profile settings and application information.
+MONTRA uses SharedPreferences for local data storage.
 
-### Local Data Storage
+The application stores relevant financial information locally and retrieves saved information when the application is accessed again.
 
-MONTRA uses Android SharedPreferences to store and retrieve application data locally.
+This allows users to retain their locally saved information between application sessions.
 
-This allows the application to retain relevant information, such as wallet balance, savings information and transaction records, between application sessions.
+## 4.3 Android Sharing Functionality
 
-### Android Mobile Integration
+MONTRA uses Android sharing functionality to allow users to share transaction receipts through available sharing applications.
 
-The application also includes a sharing function that uses Android's share functionality to allow users to share transaction receipts.
+<!-- Upload: screenshots/Share Receipt.png -->
+![Android Share Receipt](screenshots/Share%20Receipt.png)
 
-## 🎨 10. Interface Design and Accessibility
+## 4.4 Application Structure
 
-MONTRA uses a consistent visual identity to provide a clear and organized financial management experience.
+The application is organised into separate activities and resource directories to support different features.
 
-### Design Theme
+Main Kotlin files:
 
-- Application theme: Personal Finance and Savings Management.
-- Main visual identity: Dark navy and green.
-- Interface style: Simple, modern and organized.
-- Layout hierarchy: Important financial information is presented clearly.
-- Launcher icon: Custom MONTRA icon featuring an emerald-green "M" and money-inspired visual elements.
+- `MainActivity.kt`
+- `DepositActivity.kt`
+- `WithdrawActivity.kt`
+- `ProfileActivity.kt`
+- `VaultsActivity.kt`
+- `AddPersonalSavingsActivity.kt`
+- `OpenSharedVaultActivity.kt`
+- `TransactionHistoryActivity.kt`
+- `TransactionDetailActivity.kt`
 
-### Usability Considerations
+Other components:
 
-- Clear labels for financial information.
-- Readable text and organized layouts.
-- Consistent visual elements across application screens.
-- Input validation feedback to help users correct mistakes.
-- Responsive and usable layouts tested on different Android screen sizes, including Phone and Tablet.
+- `res/layout/` – XML layout files.
+- `res/drawable/` – Drawable and image resources.
+- `res/mipmap/` – Application launcher icons.
+- `AndroidManifest.xml` – Application configuration.
 
-## 🧪 11. Testing Summary
+---
 
-The application was tested using eight test cases to verify its main functions, input validation and expected outputs. Interface compatibility was also checked using Phone and Tablet emulator configurations.
+# 5. Interface Design, Accessibility and Customization
 
-### Testing Results
+MONTRA uses a consistent visual identity to provide a clear and user-friendly experience.
 
-| Test Case | Function | Expected Result | Status |
+## 5.1 Interface Design
+
+The interface includes:
+
+- Dark navy and green colour theme.
+- Consistent MONTRA application identity.
+- Organised content and navigation.
+- Readable financial information.
+- Custom application launcher icon.
+
+## 5.2 Phone Layout
+
+<!-- Upload: screenshots/Phone Layout.png -->
+![MONTRA Phone Layout](screenshots/Phone%20Layout.png)
+
+## 5.3 Tablet Layout
+
+<!-- Upload: screenshots/Tablet Layout.png -->
+![MONTRA Tablet Layout](screenshots/Tablet%20Layout.png)
+
+The application was tested using Phone and Tablet emulator configurations to evaluate its layout on different screen sizes.
+
+## 5.4 Launcher Icon
+
+<!-- Upload: screenshots/montra-logo.png -->
+![MONTRA Launcher Icon](screenshots/montra-logo.png)
+
+---
+
+# 6. Testing and Quality Assurance
+
+MONTRA was tested to evaluate its main functions, financial processing, and input handling.
+
+A total of eight test cases were performed.
+
+## 6.1 Test Cases and Results
+
+| Test Case | Description | Expected Result | Status |
 |---|---|---|---|
-| TC1 | Deposit Money | Wallet balance increases and transaction is recorded. | Passed |
-| TC2 | Withdraw Money | Wallet balance decreases and transaction is recorded. | Passed |
-| TC3 | Add Expense | Wallet balance decreases and expense category is recorded. | Passed |
-| TC4 | Budget Management | Budget and remaining amount are displayed correctly. | Passed |
-| TC5 | Transaction Details | Selected transaction information is displayed correctly. | Passed |
-| TC6 | Share Receipt | Transaction receipt can be shared successfully. | Passed |
-| TC7 | Invalid Input | Invalid financial input is rejected with appropriate feedback. | Passed |
-| TC8 | Savings Contribution | Savings progress and contribution records are updated correctly. | Passed |
+| TC1 | Deposit | Wallet balance increases correctly | Passed |
+| TC2 | Withdrawal | Wallet balance decreases correctly | Passed |
+| TC3 | Expense | Expense is recorded correctly | Passed |
+| TC4 | Monthly Budget | Budget information is updated correctly | Passed |
+| TC5 | Transaction Details | Transaction details are displayed | Passed |
+| TC6 | Share Receipt | Receipt sharing functionality works | Passed |
+| TC7 | Invalid Input | Invalid input is handled appropriately | Passed |
+| TC8 | Savings Contribution | Savings contribution is recorded correctly | Passed |
 
-**Final Testing Result: 8/8 Test Cases Passed (100%).**
+**Overall Testing Result: 8/8 Test Cases Passed (100%).**
 
-All eight test cases were successfully completed. The results demonstrate that the main application functions performed as expected during testing.
+## 6.2 Testing Categories
 
-### Screen-Size Compatibility Testing
+The testing process covers the following areas:
 
-MONTRA's interface was tested using two Android emulator screen configurations:
+- Normal operation testing – checking successful financial transactions.
+- Invalid input testing – checking how the application handles incorrect entries.
+- Boundary and balance-related testing – checking financial restrictions such as available wallet balance.
+- Feature testing – checking transaction details, sharing, budgeting, and savings.
 
-- Phone
-- Tablet
+## 6.3 Testing Evidence
 
-The application screens and navigation were checked to ensure the main interface and features remained accessible and usable across both configurations.
+<!-- Upload: screenshots/Testing Summary.png -->
+![MONTRA Testing Summary](screenshots/Testing%20Summary.png)
 
-## 🛠️ 12. Technologies Used
+---
+
+# 7. Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| Kotlin | Main programming language |
+| Kotlin | Application programming language |
 | XML | User interface design |
-| Android Studio | Development environment |
-| Gradle | Project build system |
-| Git | Version control |
-| GitHub | Source code hosting |
+| Android Studio | Application development environment |
 | SharedPreferences | Local data storage |
+| Android SDK | Android application development |
+| Git | Version control |
+| GitHub | Source code repository |
 
-## 📂 13. Project Structure
+---
 
-```text
-MONTRA/
-├── app/
-│   └── src/main/
-│       ├── java/com/example/montra/
-│       │   ├── MainActivity.kt
-│       │   ├── DepositActivity.kt
-│       │   ├── WithdrawActivity.kt
-│       │   ├── ProfileActivity.kt
-│       │   ├── VaultsActivity.kt
-│       │   ├── AddPersonalSavingsActivity.kt
-│       │   ├── OpenSharedVaultActivity.kt
-│       │   ├── TransactionHistoryActivity.kt
-│       │   └── TransactionDetailActivity.kt
-│       ├── res/
-│       │   ├── layout/
-│       │   ├── drawable/
-│       │   ├── mipmap/
-│       │   └── values/
-│       └── AndroidManifest.xml
-├── gradle/
-├── build.gradle.kts
-├── settings.gradle.kts
-└── README.md
-```
+# 8. Project Setup and Installation
 
-## ℹ️ 14. About Screen
+## 8.1 GitHub Repository
 
-The MONTRA About Screen provides basic application information, including:
+The MONTRA source code is available on GitHub.
 
-- Application name: MONTRA.
-- Application slogan: Your Money, Your Control.
-- Application description.
-- Main application features.
-- Application version: 1.0.
-- Application category: Finance.
-- GitHub repository link.
+**Repository:** [MONTRA GitHub Repository](https://github.com/2025478124-dot/Montra)
 
-## ⚙️ 15. Getting Started
-
-### Prerequisites
-
-- Android Studio.
-- Git.
-- Android Emulator or Android Device.
-
-### Installation
-
-1. Clone this repository:
+## 8.2 Clone the Repository
 
 ```bash
 git clone https://github.com/2025478124-dot/Montra.git
 ```
 
-2. Open Android Studio.
-3. Select **Open** and choose the downloaded MONTRA project folder.
-4. Wait for Gradle Sync to complete.
-5. Run the application using an Android emulator or connected Android device.
+## 8.3 Open and Run the Application
 
-## 🚀 16. Future Improvements
-
-- Cloud-based data synchronization.
-- Secure user authentication.
-- Integration with real banking services.
-- Enhanced financial reports and analytics.
-- More advanced savings rewards.
-- Improved application security.
-
-## ⚠️ 17. Known Limitations
-
-Although MONTRA provides several personal finance and savings management features, the current version has some limitations:
-
-1. **Local Data Storage** — Application data is stored locally using SharedPreferences. Data is not synchronized through cloud storage.
-2. **No Real Banking Integration** — MONTRA does not connect to actual bank accounts or process real financial transactions.
-3. **No Online Account Synchronization** — Users cannot access synchronized financial data across multiple devices.
-4. **Shared Savings Simulation** — Shared savings contributions are demonstrated within the application and do not involve actual money transfers between users.
-5. **Limited Financial Reports** — The current version focuses on basic wallet, expense, budget and savings tracking rather than advanced financial analytics.
-
-These limitations may be addressed in future versions to improve the application's functionality and user experience.
-
-## ⚠️ 18. Disclaimer
-
-MONTRA is an educational Android application project. Its wallet and savings features are intended for application demonstration and do not represent actual bank accounts or real-money banking transactions.
-
-## 👨‍💻 19. Author
-
-**Name:** MUHAMMAD AINUL HAKIM BIN ISMAIL
-
-**Student ID:** 2025478124
-
-**Class:** CS2703B2
-
-**Course:** ICT602 – Mobile Technology and Development
-
-**Project:** MONTRA — Your Money, Your Control.
-
-**Role:** Android Application Developer
-
-**Platform:** Android Studio
-
-**Programming Language:** Kotlin
-
-Developed as an individual assignment for educational purposes.
-
-## 📄 20. License
-
-This project is developed for educational purposes.
+1. Open Android Studio.
+2. Select Open Project.
+3. Locate the cloned MONTRA project folder.
+4. Wait for Gradle synchronisation to complete.
+5. Select an Android emulator or compatible Android device.
+6. Click Run to launch the application.
 
 ---
 
-<p align="center">
-  **MONTRA — Your Money, Your Control.** 💚
-</p>
+# 9. About the Application
+
+**Application Name:** MONTRA  
+**Tagline:** Your Money, Your Control.  
+**Developer:** MUHAMMAD AINUL HAKIM BIN ISMAIL  
+**Student ID:** 2025478124  
+**Class:** CS2703B2  
+**Course:** ICT602 – Mobile Technology and Development
+
+**GitHub Repository:** [https://github.com/2025478124-dot/Montra](https://github.com/2025478124-dot/Montra)
+
+---
+
+# 10. Future Improvements
+
+Possible future improvements include:
+
+- Cloud database integration.
+- User authentication and account management.
+- Real bank integration.
+- Automatic savings contributions.
+- More detailed financial reports and charts.
+- Improved shared savings collaboration.
+- Additional rewards and achievements.
+
+---
+
+# 11. Known Limitations
+
+The current version of MONTRA has the following limitations:
+
+- Financial data is stored locally using SharedPreferences.
+- The application does not provide real bank integration.
+- Shared savings functionality is simulated.
+- Data is not synchronised across multiple devices through a cloud database.
+- Financial reports and analytics are limited.
+
+---
+
+# 12. Disclaimer
+
+MONTRA is developed for educational purposes as part of the ICT602 Mobile Technology and Development individual assignment.
+
+The application demonstrates personal finance management concepts and does not function as a real banking application.
+
+---
+
+# 13. Author
+
+**MUHAMMAD AINUL HAKIM BIN ISMAIL**
+
+Student ID: 2025478124  
+Class: CS2703B2  
+Course: ICT602 – Mobile Technology and Development
+
+---
+
+# 14. License
+
+This project was developed for academic and educational purposes.
