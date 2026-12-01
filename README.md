@@ -124,7 +124,7 @@ The following screenshots demonstrate the main interfaces of MONTRA.
 
 ### 6.2 Wallet and Budget
 
-![Wallet and Budget](screenshots/Wallet&Budget.png)
+![Wallet and Budget](screenshots/Wallet%20&%20Budget.png)
 
 ### 6.3 Transaction History
 
