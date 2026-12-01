@@ -120,7 +120,7 @@ The following screenshots demonstrate the main interfaces of MONTRA.
 
 ### 6.1 Home Screen
 
-![MONTRA Home Screen](screenshots/home.png)
+![MONTRA Home Screen](screenshots/Home%20Screen.png)
 
 ### 6.2 Wallet and Budget
 
