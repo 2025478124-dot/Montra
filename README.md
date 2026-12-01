@@ -110,28 +110,26 @@ MONTRA is designed for:
 
 The following screenshots demonstrate the main interfaces of MONTRA.
 
-> Replace the image filenames below with the exact names of the screenshots uploaded to the GitHub repository.
-
 ### 6.1 Home Screen
-![MONTRA Home Screen](screenshots/home.png)
+![MONTRA Home Screen](Home%20Screen.png)
 
 ### 6.2 Wallet and Budget
-![MONTRA Wallet and Budget](screenshots/budget.png)
+![MONTRA Wallet and Budget](Wallet%20%26%20Budget.png)
 
 ### 6.3 Transaction History
-![MONTRA Transaction History](screenshots/transaction-history.png)
+![MONTRA Transaction History](Transaction%20History.png)
 
 ### 6.4 Transaction Details
-![MONTRA Transaction Details](screenshots/transaction-detail.png)
+![MONTRA Transaction Details](Transaction%20Details.png)
 
 ### 6.5 Personal Savings Vault
-![MONTRA Personal Savings Vault](screenshots/personal-vault.png)
+![MONTRA Personal Savings Vault](Personal%20Savings%20Vault.png)
 
 ### 6.6 Shared Savings Vault
-![MONTRA Shared Savings Vault](screenshots/shared-vault.png)
+![MONTRA Shared Savings Vault](Shared%20Savings%20Vault.png)
 
 ### 6.7 Profile and About
-![MONTRA Profile and About](screenshots/profile.png)
+![MONTRA Profile](Profile.png)
 
 ## ⚙️ 7. System Logic and Processing Rules
 
