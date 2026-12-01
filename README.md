@@ -75,7 +75,7 @@ Users can:
 - The wallet balance is updated after a successful transaction.
 
 <!-- Upload: screenshots/Deposit Output.png -->
-![Deposit Processing](screenshots/Deposit-Output.png)
+![Deposit Processing](screenshots/Deposit_Output.png)
 
 <!-- Upload: screenshots/Withdrawal Output.png -->
 ![Withdrawal Processing](screenshots/Withdrawal%20Output.png)
