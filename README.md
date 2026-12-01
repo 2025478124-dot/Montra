@@ -148,7 +148,7 @@ The following screenshots demonstrate the main interfaces of MONTRA.
 
 ### 6.8 Launcher Icon
 
-![MONTRA Launcher Icon](screenshots/montra logo.png)
+![MONTRA Launcher Icon](screenshots/montra%20logo.png)
 
 ## ⚙️ 7. System Logic and Processing Rules
 
