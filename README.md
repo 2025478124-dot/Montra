@@ -312,6 +312,7 @@ The MONTRA About Screen provides basic application information, including:
 1. Clone this repository:
 
 ```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
 2. Open Android Studio.
