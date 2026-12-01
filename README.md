@@ -281,11 +281,19 @@ The interface includes:
 
 <!-- Upload: screenshots/Phone Layout.png -->
 ![MONTRA Phone Layout](screenshots/Phone%20Layout.png)
+![MONTRA Phone Layout](screenshots/Phone%20Layout(2).png)
+![MONTRA Phone Layout](screenshots/Phone%20Layout(3).png)
+![MONTRA Phone Layout](screenshots/Phone%20Layout(4).png)
+
 
 ## 5.3 Tablet Layout
 
 <!-- Upload: screenshots/Tablet Layout.png -->
 ![MONTRA Tablet Layout](screenshots/Tablet%20Layout.png)
+![MONTRA Tablet Layout](screenshots/Tablet%20Layout(2).png)
+![MONTRA Tablet Layout](screenshots/Tablet%20Layout(3).png)
+![MONTRA Tablet Layout](screenshots/Tablet%20Layout(4).png)
+
 
 The application was tested using Phone and Tablet emulator configurations to evaluate its layout on different screen sizes.
 
