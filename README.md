@@ -326,10 +326,6 @@ The testing process covers the following areas:
 - Boundary and balance-related testing – checking financial restrictions such as available wallet balance.
 - Feature testing – checking transaction details, sharing, budgeting, and savings.
 
-## 6.3 Testing Evidence
-
-<!-- Upload: screenshots/Testing Summary.png -->
-![MONTRA Testing Summary](screenshots/Testing%20Summary.png)
 
 ---
 
