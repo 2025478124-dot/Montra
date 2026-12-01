@@ -227,24 +227,24 @@ Screen-size compatibility and accessibility should be verified through testing o
 
 ## 🧪 11. Testing Summary
 
-The application is tested to verify its main functions, input validation and expected outputs.
+The application was tested using eight test cases to verify its main functions, input validation and expected outputs.
 
-### Testing Progress
+### Testing Results
 
 | Test Case | Function | Expected Result | Status |
 |---|---|---|---|
 | TC1 | Deposit Money | Wallet balance increases and transaction is recorded. | Passed |
 | TC2 | Withdraw Money | Wallet balance decreases and transaction is recorded. | Passed |
 | TC3 | Add Expense | Wallet balance decreases and expense category is recorded. | Passed |
-| TC4 | Budget Management | Budget and remaining amount are displayed correctly. | Pending |
-| TC5 | Transaction Details | Selected transaction information is displayed correctly. | Pending |
-| TC6 | Share Receipt | Transaction receipt can be shared. | Pending |
-| TC7 | Invalid Input | Invalid financial input is rejected with appropriate feedback. | Pending |
-| TC8 | Savings Contribution | Savings progress and contribution records are updated correctly. | Pending |
+| TC4 | Budget Management | Budget and remaining amount are displayed correctly. | Passed |
+| TC5 | Transaction Details | Selected transaction information is displayed correctly. | Passed |
+| TC6 | Share Receipt | Transaction receipt can be shared successfully. | Passed |
+| TC7 | Invalid Input | Invalid financial input is rejected with appropriate feedback. | Passed |
+| TC8 | Savings Contribution | Savings progress and contribution records are updated correctly. | Passed |
 
-**Current Testing Progress: 3/8 Test Cases Passed**
+**Final Testing Result: 8/8 Test Cases Passed (100%).**
 
-Testing statuses will be updated after each test is completed.
+All eight test cases were successfully completed. The results demonstrate that the main application functions performed as expected during testing.
 
 ## 🛠️ 12. Technologies Used
 
